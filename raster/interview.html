@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RASTER · 早期企业研究工作台</title><link rel="stylesheet" href="../base.css">
+<style>
+body{background:#0c1019;--ink:#ecf1fd;--muted:#b0bcd3;--line:#293348;--accent:#9fb8ff}
+main{max-width:1140px}header a,footer a,.link{color:var(--accent)}
+.lead{margin:27px 0 23px}.lead h1{font-size:clamp(25px,4vw,40px)}.lead p{font-size:15px}
+nav,aside,.panel{border-radius:14px;border:1px solid var(--line);background:#131a28}
+nav{padding:8px;display:flex;gap:8px;margin-bottom:16px}
+button{font:inherit;cursor:pointer;padding:10px 16px;border:0;border-radius:9px;color:var(--muted);background:transparent;text-align:left}
+nav button{flex:1}button:hover{background:#1d2840}button[aria-pressed=true]{background:#253963;color:#e1ebff}nav span{font-size:13px;padding-left:10px;color:#aab7d4}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px}
+.panel,aside{padding:23px 24px}
+h2{font-size:24px;margin-top:3px}h3{font-size:17px}p,label{font-size:15px}h3+p{margin-top:8px}
+.item{margin-top:17px;padding-top:16px;border-top:1px solid var(--line)}
+.item small{display:block;color:#91dccc;margin-bottom:6px}.item:nth-child(4) small{color:#ffd194}.item:nth-child(5) small{color:#c5acff}
+.link{margin:9px 14px 0 0;display:inline-block;font-size:13px}.link:hover{text-decoration:underline}
+label{display:flex;align-items:baseline;gap:10px;margin-top:12px;padding:11px;background:#1b2538;border-radius:8px;cursor:pointer}
+input{accent-color:#7ea1ff;flex:none;width:15px;height:15px;margin:0}
+textarea{width:100%;color:var(--ink);font:inherit;font-size:14px;border-radius:8px;padding:10px;background:#0d1320;border:1px solid #394963;min-height:75px;margin:14px 0 10px;resize:vertical}
+#download{display:block;text-align:center;font-weight:600;border-radius:8px;background:#acc4ff;color:#11213d;padding:10px 8px}#download:hover{background:#c8d8ff}
+#download[aria-disabled=true]{opacity:.5;pointer-events:none}
+footer{gap:14px}footer a{text-decoration:underline}footer span{flex:1}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.panel,aside{padding:18px}nav span{display:block;padding:0}nav button{padding:8px 12px}footer{display:block}footer a{display:block;margin-top:10px}}
+</style></head>
+<body><main>
+<header><a href="../">← 作品集</a><b>RASTER &nbsp; / &nbsp; 研究工作台</b></header>
+<div class="lead"><small>公开案例演示 &nbsp; / &nbsp; 2026.12</small><h1>从公开线索到访谈提纲</h1><p>选择一家企业，核对资料与研究判断，勾选你想问的问题。演示使用预置资料，不进行实时检索或推理。</p></div>
+<nav aria-label="公司案例"><button aria-pressed="true">Skyways<span>无人货运</span></button><button aria-pressed="false">Verto<span>跨境支付</span></button></nav>
+<div class="grid">
+<section class="panel" aria-live="polite"><small id="title"></small><h2 id="key"></h2>
+<div class="item"><small>01 &nbsp; 公开资料</small><p id="evidence"></p><div id="sources"></div></div>
+<div class="item"><small>02 &nbsp; 初步判断</small><p id="view"></p></div>
+<div class="item"><small>03 &nbsp; 反方观点与信息缺口</small><p id="counter"></p></div>
+</section>
+<aside><h3>访谈提纲</h3><p id="who"></p><div id="questions"></div>
+<textarea id="note" maxlength="600" aria-label="补充问题" placeholder="还想核实什么？写下补充问题…"></textarea>
+<a id="download" download>导出提纲</a></aside></div>
+<footer><span>完整版本支持行业检索、线索归类、多维度分析与企业对比。此处的选择与备注只在当前页面有效。</span><a href="../copilot/">体验化学科研 Copilot →</a></footer>
+</main><script src="cases.js"></script></body></html>
