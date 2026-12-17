@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+:root{--ink:#112436;--line:#d8dfe3;--muted:#546677;--accent:#244fc3}
+body{margin:0;color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f8f9}
+main{max-width:1090px;padding:0 32px;margin:auto}
+a{color:inherit;text-decoration:none}
+header,footer,.info strong{display:flex;align-items:center;justify-content:space-between}
+header,footer{font-size:14px;padding:22px 0;color:var(--muted);gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line)}
+header b{color:var(--ink);letter-spacing:1px;font-size:13px}
+header i{display:inline-block;background:linear-gradient(130deg,#2b57ce 48%,transparent 48% 55%,#126856 55%);width:15px;height:15px;vertical-align:-2px;margin-right:6px;border-radius:3px}
+header a:hover{color:var(--accent);text-decoration:underline}
+small{font:600 12px/1.65 ui-monospace,monospace;color:var(--accent);letter-spacing:.09em}
+.lead{margin:clamp(32px,6vh,66px) 0 30px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4.5vw,54px);line-height:1.22;letter-spacing:-.035em;margin:10px 0 14px}p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{display:flex;flex-direction:column;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:white;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 38px #28426815}
+.card:last-child{--accent:#0c6455}.poster svg{width:100%;display:block}.cobalt{background:#1b3886}.pine{background:#085348}
+.info{padding:24px 28px 18px;display:flex;flex-direction:column;flex:1}
+h2{font-size:28px;letter-spacing:-.025em;line-height:1.35;margin:6px 0 10px}
+.info p{font-size:15px;flex:1;margin-bottom:22px}.info strong{border-top:1px solid var(--line);padding-top:12px;color:var(--accent);font-size:15px}.info span{font-size:23px}
+footer{font-size:13px;padding-bottom:35px}
+@media(max-width:720px){main{padding:0 18px}.cards{grid-template-columns:1fr}.info{padding:18px 20px 12px}header{padding:16px 0}.lead{margin:26px 0 21px}.lead p{font-size:15px}.poster svg{max-height:160px}}
